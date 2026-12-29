@@ -19,6 +19,20 @@
       <a href="https://github.com/jon2281/Vodka-Presence/releases/tag/v3.5.2"><img src="https://raw.githubusercontent.com/jon2281/Vodka-Presence/download-counts/windows.svg" alt="Vodka Presence Windows downloads"></a>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/jon2281/GTA-6-Custom-Radio-Station"><strong>Vice Air source fork</strong></a><br>
+      Forked from <a href="https://github.com/kunaiss/GTA-6-Custom-Radio-Station">Custom Radio</a> by <a href="https://github.com/kunaiss">kunaiss</a>
+    </td>
+    <td align="center" valign="top">
+      <a href="https://github.com/jon2281/Vice-Rewind-Source"><strong>Vice Rewind source fork</strong></a><br>
+      Forked from <a href="https://github.com/Wilnox23/Tenet-VI">Tenet-VI</a> by <a href="https://github.com/Wilnox23">Wilnox23</a>
+    </td>
+    <td align="center" valign="top">
+      <a href="https://github.com/jon2281/Vodka-Presence/tree/main/src"><strong>Vodka Presence source</strong></a><br>
+      <a href="https://github.com/jon2281/Vodka-Presence/blob/main/Build.ps1">Build script</a> · <a href="https://github.com/jon2281/Vodka-Presence/tree/main/tests">Tests</a>
+    </td>
+  </tr>
 </table>
 
-<p align="center">Open a card for the guide. Download links get the Windows ZIP. Counts are per release.</p>
+<p align="center">Open a card for the guide or use Download for the Windows ZIP. Counts are per release.</p>
