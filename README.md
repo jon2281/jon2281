@@ -1,3 +1,5 @@
+<p align="center"><strong>GTA VI projects for Windows</strong><br>Choose a picture for setup and source code. Download opens the current Windows ZIP.</p>
+
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
@@ -35,4 +37,6 @@
   </tr>
 </table>
 
-<p align="center">Open a project for its guide and source code. Download gets the Windows ZIP. Counts are per release.</p>
+<p align="center"><a href="https://github.com/jon2281/GTA-6-Custom-Radio-Station/blob/vice-air/NEXT.md">Vice Air in testing</a> · <a href="https://github.com/jon2281/Vice-Rewind-Source/blob/main/NEXT.md">Rewind in testing</a> · <a href="https://github.com/jon2281/Vodka-Presence/blob/main/docs/ROADMAP.md">Presence plans</a></p>
+
+<p align="center"><sub>Download counts cover the Windows ZIP for each release shown above.</sub></p>
