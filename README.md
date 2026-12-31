@@ -1,4 +1,4 @@
-<p align="center"><strong>GTA VI projects for Windows</strong><br>Choose a picture for setup and source code. Download opens the current Windows ZIP.</p>
+<p align="center"><strong>GTA VI projects for Windows</strong><br>Choose a picture for the guide and source. Download opens the version shown.</p>
 
 <table>
   <tr>
@@ -37,6 +37,8 @@
   </tr>
 </table>
 
-<p align="center"><a href="https://github.com/jon2281/GTA-6-Custom-Radio-Station/blob/vice-air/NEXT.md">Vice Air in testing</a> · <a href="https://github.com/jon2281/Vice-Rewind-Source/blob/main/NEXT.md">Rewind in testing</a> · <a href="https://github.com/jon2281/Vodka-Presence/blob/main/docs/ROADMAP.md">Presence plans</a></p>
+<p align="center"><strong>Try the new versions</strong><br>All 96 Nina recordings in one radio ZIP · Native PS5 rewind controls</p>
 
-<p align="center"><sub>Download counts cover the Windows ZIP for each release shown above.</sub></p>
+<p align="center"><a href="https://github.com/jon2281/GTA-6-Custom-Radio-Station/blob/vice-air/NEXT.md">Vice Air R5.5 Preview</a> · <a href="https://github.com/jon2281/Vice-Rewind-Source/blob/main/NEXT.md">Rewind 5.3 Preview</a> · <a href="https://github.com/jon2281/Vodka-Presence/blob/main/docs/ROADMAP.md">Presence plans</a></p>
+
+<p align="center"><sub>Counts are per Windows ZIP. The optional previews have separate counters.</sub></p>
