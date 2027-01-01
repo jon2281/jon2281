@@ -1,4 +1,4 @@
-<p align="center"><strong>GTA VI projects for Windows</strong><br>Choose a picture for setup. Use Download for the current Windows ZIP.</p>
+<p align="center"><strong>GTA VI projects for Windows</strong><br>Choose a picture for setup. Use Download for the current Windows ZIP.<br><a href="https://gta6-mods.fr/en/profile/jfox/">JFox on GTA6-Mods.fr</a></p>
 
 <table>
   <tr>
