@@ -13,10 +13,10 @@
   <tr>
     <td align="center" width="39%"><a href="https://github.com/jon2281/Vice-Rewind-Source"><img src="vice-rewind.svg" width="340" alt="Vice Rewind guide and code"></a></td>
     <td valign="middle">
-      <a href="https://github.com/jon2281/Vice-Rewind/releases/download/v5.3/Vice-Rewind-5.3-Windows-x64.zip"><strong>Download Vice Rewind 5.3</strong></a>
-      <a href="https://github.com/jon2281/Vice-Rewind/releases/tag/v5.3"><img src="https://raw.githubusercontent.com/jon2281/Vice-Rewind/download-counts/windows.svg" alt="5.3 Windows ZIP downloads" align="absmiddle"></a><br>
+      <a href="https://github.com/jon2281/Vice-Rewind/releases/download/v5.3.1/Vice-Rewind-5.3.1-Windows-x64.zip"><strong>Download Vice Rewind 5.3.1</strong></a>
+      <a href="https://github.com/jon2281/Vice-Rewind/releases/tag/v5.3.1"><img src="https://raw.githubusercontent.com/jon2281/Vice-Rewind/download-counts/windows.svg" alt="5.3.1 Windows ZIP downloads" align="absmiddle"></a><br>
       Rewind up to 15 seconds with a controller or keyboard.<br>
-      <sub><a href="https://github.com/jon2281/Vice-Rewind-Source">Setup</a> · <a href="https://github.com/jon2281/Vice-Rewind/releases/tag/v5.3">Release notes</a> · <a href="https://github.com/jon2281/Vice-Rewind/releases">Versions</a> · <a href="https://github.com/jon2281/Vice-Rewind-Source/blob/main/NEXT.md">Roadmap</a> · <a href="https://github.com/jon2281/Vice-Rewind-Source/commits/main/">Commits</a></sub>
+      <sub><a href="https://github.com/jon2281/Vice-Rewind-Source">Setup</a> · <a href="https://github.com/jon2281/Vice-Rewind/releases/tag/v5.3.1">Release notes</a> · <a href="https://github.com/jon2281/Vice-Rewind/releases">Versions</a> · <a href="https://github.com/jon2281/Vice-Rewind-Source/blob/main/NEXT.md">Roadmap</a> · <a href="https://github.com/jon2281/Vice-Rewind-Source/commits/main/">Commits</a></sub>
     </td>
   </tr>
   <tr>
@@ -30,7 +30,7 @@
   </tr>
 </table>
 
-**Playing music while you rewind?** Install Vice Air R5.5 and copy only `plugins\Rewind.asi` from Rewind 5.3 to your launcher’s plugins folder. You can skip the old radio add-on. Each project also works on its own.
+**Playing music while you rewind?** Install Vice Air R5.5 and copy only `plugins\Rewind.asi` from Rewind 5.3.1 to your launcher’s plugins folder. You can skip the old radio add-on. Each project also works on its own.
 
 **Updating VISE?** [Check your radio menu first](https://github.com/jon2281/GTA-6-Custom-Radio-Station/blob/vice-air/docs/pause-row.md). The optional checker leaves your files in place.
 

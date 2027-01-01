@@ -761,7 +761,7 @@
 <rect x="0" y="0" width="216" height="134" rx="0" fill="url(#shadow)" />
 <text x="23" y="56" font-family="Arial, Helvetica, sans-serif" font-size="24.5" font-weight="700" fill="#fff6ec" letter-spacing="-.75">Vice Rewind</text>
 <rect x="23" y="73" width="148" height="34" rx="17" fill="#ffe378" />
-<text x="39" y="95" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#100d2c" >View 5.3</text>
+<text x="39" y="95" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#100d2c" >View 5.3.1</text>
 <path d="M143 95l10 -10m-10 0h10v10" fill="none" stroke="#100d2c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 </g>
 </svg>
