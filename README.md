@@ -23,7 +23,7 @@
     <td align="center" width="39%"><a href="https://github.com/jon2281/Vodka-Presence"><img src="vodka-presence.svg" width="340" alt="Vodka Presence guide and code"></a></td>
     <td valign="middle">
       <a href="https://github.com/jon2281/Vodka-Presence/releases/download/v3.5.2/Vodka-Presence-3.5.2-Windows-x64.zip"><strong>Download Vodka Presence 3.5.2</strong></a>
-      <a href="https://github.com/jon2281/Vodka-Presence/releases/tag/v3.5.2"><img src="https://raw.githubusercontent.com/jon2281/Vodka-Presence/download-counts/windows.svg" alt="3.5.2 Windows ZIP downloads" align="absmiddle"></a><br>
+      <a href="https://github.com/jon2281/Vodka-Presence/releases/tag/v3.5.2"><img src="https://raw.githubusercontent.com/jon2281/Vodka-Presence/download-counts/overview.svg" alt="Vodka Presence ZIP downloads on GitHub, total and latest stable" align="absmiddle"></a><br>
       Spoiler-free Discord activity with optional music and driving details.<br>
       <sub><a href="https://github.com/jon2281/Vodka-Presence">Setup</a> · <a href="https://github.com/jon2281/Vodka-Presence/releases/tag/v3.5.2">Release notes</a> · <a href="https://github.com/jon2281/Vodka-Presence/releases">Versions</a> · <a href="https://github.com/jon2281/Vodka-Presence/blob/main/docs/ROADMAP.md">Roadmap</a> · <a href="https://github.com/jon2281/Vodka-Presence/commits/main/">Commits</a></sub>
     </td>
